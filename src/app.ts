@@ -4,6 +4,9 @@ import loginRoute from "./modules/authentication/auth-route";
 import errorHandler from "./middleware/errorHandler";
 const app: Application = express();
 
+//in build middleware
+app.use(express.json()); 
+
 app.get("/", (req: Request, res: Response) => {
   res.send("Hello World!");
 });
